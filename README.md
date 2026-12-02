@@ -10,6 +10,8 @@ Pages serves them from the `gh-pages` branch, which is kept the same as
 - `clip.mp4`, `clip.jpg`: that clip and the still shown before it plays.
 - `share.jpg`: the picture shown when the page's address is shared.
 - `privacy.html`: the privacy policy, https://rbechtold69.github.io/screenbomb/privacy.html
+- `press.html`: a press kit for writers and video makers, with the facts,
+  the clip and four iPhone Duo screenshots (`press/`). Added Dec 2, 2026.
 
 The App Store page links to both, and the app links to the privacy policy,
 so these addresses must keep working. The app itself lives in a separate
